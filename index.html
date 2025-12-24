@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聖誕快樂 🎄</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 25%, #2c5364 75%, #1a4d5e 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            overflow-y: auto;
+            position: relative;
+            padding: 40px 20px;
+        }
+
+        .snowflake {
+            position: absolute;
+            top: -10px;
+            color: white;
+            font-size: 1em;
+            opacity: 0.8;
+            animation: fall linear infinite;
+            z-index: 1;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 50px 40px;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            position: relative;
+            z-index: 2;
+            animation: slideIn 1s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .tree {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: bounce 2s ease-in-out infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        h1 {
+            color: #11086f;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .message {
+            color: #2c3e50;
+            font-size: 1.2em;
+            line-height: 1.8;
+            margin: 30px 0;
+        }
+
+        .decorations {
+            font-size: 30px;
+            margin: 20px 0;
+            letter-spacing: 10px;
+        }
+
+        .qr-section {
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 2px dashed #c41e3a;
+        }
+
+        .qr-title {
+            color: #c41e3a;
+            font-size: 1em;
+            margin-bottom: 15px;
+        }
+
+        #qrcode {
+            display: inline-block;
+            padding: 15px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer {
+            margin-top: 30px;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+
+        .glow {
+            animation: glow 2s ease-in-out infinite;
+        }
+
+        @keyframes glow {
+            0%, 100% {
+                text-shadow: 0 0 10px rgba(43, 6, 229, 0.5);
+            }
+            50% {
+                text-shadow: 0 0 20px rgba(21, 89, 223, 0.8);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="tree">🎄</div>
+        <h1 class="glow">聖誕快樂</h1>
+        <div class="decorations">🎁 ⛄ 🔔 ❄️</div>
+        
+        <div class="message">
+            <p>因為我交換禮物收到卡片我覺得太酷了想要來學一下所以連夜做了電子賀卡</p>
+            <p>原本也有在猶豫要寫生日卡片還是聖誕卡片</p>
+            <p>但因為我的靈感比初雪融化的速度還快加上有點忘記生日具體是哪天 想說還是想做就做好了</p>
+            <p>今年的佳臻很棒喔！真的發生了很多事情 我們都擁有一個大起大落的2025</p>
+            <p>因為不知道怎麼給你最適合的幫助還非常擔心弄巧成拙所以我大多時候比較是在旁邊默默關注你</p>
+            <p>有時候也會想說 哇 你真的很厲害 學業 工作 感情 居然都被你扛住 我好像還有很多要學習的地方</p>
+            <p>很高興你在瘋狂的上半年結束後 下半年越來越找到很多日常生活外的消遣 打排球 去唱歌小酒館 都很棒！我覺得很酷 大佬多帶帶我</p>
+            <p>希望你也能繼續保持這份堅持和勇氣 然後掙脫束縛 去往你想去的任何地方</p>
+            <p>也希望貓咪們都健健康康然後每天吃好睡好繼續當可愛小貓咪</p>
+            <p>然後也真的很謝謝你家一直不斷收留我 讓我可以不用在野外被蚊子咬或咬蚊子</p>
+            <p>最後!希望你聖誕節快樂 新年快樂 也希望你在新的一年裡一切順利~~</p>
+        </div>
+
+        <!-- <div class="qr-section">
+            <div class="qr-title">📱 掃描 QR Code 分享給朋友</div>
+            <div id="qrcode"></div>
+        </div> -->
+
+        <div class="footer">
+            <p>🎄Merry Christmas by Susan🎄</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script>
+        // 創建雪花效果
+        function createSnowflakes() {
+            const snowflakes = ['❄', '❅', '❆'];
+            for (let i = 0; i < 50; i++) {
+                const snowflake = document.createElement('div');
+                snowflake.className = 'snowflake';
+                snowflake.textContent = snowflakes[Math.floor(Math.random() * snowflakes.length)];
+                snowflake.style.left = Math.random() * 100 + '%';
+                snowflake.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                snowflake.style.animationDelay = Math.random() * 5 + 's';
+                snowflake.style.fontSize = (Math.random() * 10 + 10) + 'px';
+                document.body.appendChild(snowflake);
+            }
+        }
+
+        // 生成 QR Code
+        function generateQRCode() {
+            const currentURL = window.location.href;
+            new QRCode(document.getElementById("qrcode"), {
+                text: currentURL,
+                width: 150,
+                height: 150,
+                colorDark: "#c41e3a",
+                colorLight: "#ffffff",
+                correctLevel: QRCode.CorrectLevel.H
+            });
+        }
+
+        // 初始化
+        createSnowflakes();
+        generateQRCode();
+    </script>
+</body>
+</html>
